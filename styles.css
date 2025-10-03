@@ -1,0 +1,53 @@
+h1 {
+  text-decoration: underline;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial", sans-serif;
+  color: white;
+
+  /* Гарний анімований фон */
+  background: linear-gradient(-45deg, #ff6a00, #ee0979, #00f260, #0575e6);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+/* Анімація градієнта */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Контейнер тексту */
+.container {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.3); /* напівпрозорий чорний блок */
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+/* Заголовок */
+h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px black;
+}
+
+/* Абзац */
+p {
+  font-size: 1.5em;
+  text-shadow: 1px 1px 8px black;
+}
